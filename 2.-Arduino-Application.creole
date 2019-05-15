@@ -1,0 +1,8 @@
+The objective of this project is to record sound through Arduino and store the sound as a wav file in the SD card. The main hardware used were:
+
+MAX9814 module
+Micro SD Card module
+Arduino Uno microprocessor
+
+With the hardware prepared, set up the circuit as shown in file “circuit diagram”. Then download the file “Audio_Codec.ino” and run it through Arduino IDE and upload to the Arduino borad, then the project is ready to work.
+
