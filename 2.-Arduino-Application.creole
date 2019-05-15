@@ -6,5 +6,5 @@ Micro SD Card module
 
 Arduino Uno microprocessor
 
-With the hardware prepared, set up the circuit as shown in file “circuit diagram”. Then download the file “Audio_Codec.ino” and run it through Arduino IDE and upload to the Arduino borad, then the project is ready to work.
+With the hardware prepared, set up the circuit as shown in file “circuit diagram.JPG”. Then download the file “Audio_Codec.ino” and run it through Arduino IDE and upload to the Arduino borad, then the project is ready to work.
 
