@@ -1,4 +1,4 @@
-The objective of this project is to record sound through Arduino and store the sound as a wav file in the SD card. The main hardware used were:
+The objective of this project is to record sound through Arduino and store the sound as a wav file in the SD card. The main hardware used are:
 
 MAX9814 module
 
