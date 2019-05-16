@@ -1,0 +1,1 @@
+The project worked and achieve its primary goal, storing data into SD card as a wav file. But the recorded sound was very corrupted because Arduino can not do a high rate sampling. Thus, using Arduino to do this project can only be a rough prototype with many limitations. But the advantage does exist that Arduino module is cheap, and it is nice for a new learner to start with.
